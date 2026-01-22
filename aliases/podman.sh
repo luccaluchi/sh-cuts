@@ -1,0 +1,10 @@
+# --- Podman Infrastructure ---
+alias pc='podman compose'
+alias pcup='podman compose up'
+alias pcud='podman compose up -d'
+alias pcd='podman compose down'
+alias pcr='podman compose up -d --force-recreate'
+alias pl='podman logs -f'
+alias pps='podman ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"'
+alias pclean='podman system prune -a --volumes'
+alias occ='podman exec --user www-data nextcloud-app php occ'
